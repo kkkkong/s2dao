@@ -245,6 +245,18 @@
       </snapshots>
     </repository>
     
+    <repository>
+      <id>kkkkong-maven</id>
+      <name>Kong Maven Repository</name>
+      <url>https://kkkkong.github.io/seasar2/maven2</url>
+      <releases>
+        <enabled>true</enabled>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </repository>
+    
     <!-- Seasar ไว้เป็น secondary (ถ้าจำเป็น) -->
     <repository>
       <id>seasar</id>
