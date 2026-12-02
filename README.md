@@ -19,7 +19,11 @@ S2Dao is a Java library from the Seasar project that provides Data Access Object
 ## Quick start
 
 Requirements:
-- JDK with Maven support. The project was historically compiled for Java 1.4; modern JDKs can be used but you may need to set compatibility options.
+- JDK 8 or later. The artifacts are compiled with `source`/`target` 1.8.
+- On JDK 9+, Seasar2 reflection requires `--add-opens` JVM options at runtime.
+  The Maven `jdk9plus` profile adds these automatically when running tests.
+
+Verified build/test matrix: JDK 8, 11, 17, 21, 25, and 27 (Temurin).
 
 Build and install locally:
 
