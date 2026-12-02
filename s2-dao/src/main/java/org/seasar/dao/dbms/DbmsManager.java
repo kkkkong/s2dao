@@ -70,7 +70,8 @@ public final class DbmsManager {
             String className = dbmsClassNames.getProperty("");
             for (Iterator i = dbmsClassNames.keySet().iterator(); i.hasNext();) {
                 String productPrefix = (String) i.next();
-                if (productName.startsWith(productPrefix)) {
+                if (productPrefix.length() > 0
+                        && productName.startsWith(productPrefix)) {
                     className = dbmsClassNames.getProperty(productPrefix);
                     break;
                 }
