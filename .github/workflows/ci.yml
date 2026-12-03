@@ -1,4 +1,4 @@
-name: S2Dao Java 8 CI & Package
+name: S2Dao CI & Package
 
 on:
   push:
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        java: [8]
+        java: [8, 11, 17, 21, 23, 25, 27]
 
     steps:
       - name: Checkout code
